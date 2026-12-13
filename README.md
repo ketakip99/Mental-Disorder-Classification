@@ -2,23 +2,29 @@
 Paper Link: https://dl.acm.org/doi/10.1145/3793449.3793453
 
 ## Overview
-This project applies supervised learning to classify mental disorders based on a range of behavioral indicators. By combining multiple machine learning models, the system aims to assist early-stage mental health diagnosis. This was further extended by SHAP explanability (XML), details of which can be found in our pubished paper. 
-
+This project focuses on classifying mental disorders using behavioral and psychological indicators. By combining multiple machine learning models, the system aims to assist early-stage mental health diagnosis. It explores traditional ML algorithms, ensemble learning, attention-based neural networks, and Explainable AI (SHAP).
 
 ## Dataset
-- Source: Kaggle  
-- Patient records with features including sleep issues, self-harm tendencies, anxiety, emotional stability, etc.
+[Mental Disorder Classification – Kaggle](https://www.kaggle.com/datasets/cid007/mental-disorder-classification)
 
-## Models Applied
-- CatBoost Classifier (83% Accuracy)
-- Voting Ensemble (Random Forest, KNN, Decision Tree)
-- XGBoost, LightGBM, AdaBoost
-- Neural Network (Keras)
+- Patient records with 18 attributes
+- 4 target classes: Bipolar Type-1, Bipolar Type-2, Depression, and Normal.
 
-## Evaluation Metrics
-- Accuracy, Precision, Recall, F1-Score
-- Confusion Matrices
-- Model comparison via heatmaps and correlation plots
+## Models Implemented
+
+- **Machine Learning:** CatBoost, XGBoost, LightGBM, AdaBoost, SVM, KNN, Decision Tree, Random Forest.
+- **Ensemble Learning:** Hard Voting, Soft Voting, Stacking.
+- **Naive Bayes:** Gaussian and Bernoulli.
+- **Deep Learning:** Feed-forward Neural Network and Attention-Based Neural Networks.
+
+## Explainable AI & Evaluation
+
+- SHAP feature importance and summary plots.
+- Confusion matrix.
+- Correlation heatmap.
+- Classification reports (Precision, Recall, F1-score).
+- Random Forest hyperparameter tuning using GridSearchCV.
+- Training and validation performance visualizations.
 
 ## Tools & Libraries
 - Scikit-learn, TensorFlow Keras  
@@ -27,3 +33,12 @@ This project applies supervised learning to classify mental disorders based on a
 
 ## Outcome
 A reliable, interpretable model capable of aiding professionals in recognizing mental health patterns. The ensemble models showed strong performance across all major evaluation metrics.
+
+## Disclaimer
+
+This project is for academic and educational purposes only. Its predictions are experimental and are not intended for clinical diagnosis.
+
+## Contributors
+
+- Ketaki Paranjape
+- Rajasi Barapatre
