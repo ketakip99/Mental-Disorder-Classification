@@ -1,4 +1,4 @@
-# Mental Disorder Classification | Applied and Explainable Machine Learning
+# Mental Disorder Classification | Explainable Machine Learning
 Paper Link: https://dl.acm.org/doi/10.1145/3793449.3793453
 
 ## Overview
